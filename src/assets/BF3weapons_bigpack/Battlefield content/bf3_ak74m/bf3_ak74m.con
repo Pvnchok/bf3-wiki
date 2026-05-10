@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_ak74m
+
+ObjectTemplate.create GenericFireArm bf3_ak74m
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_ak74m
+
+include bf3_ak74m.tweak

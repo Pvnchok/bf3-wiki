@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_pp19
+
+ObjectTemplate.create GenericFireArm bf3_pp19
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_pp19
+
+include bf3_pp19.tweak

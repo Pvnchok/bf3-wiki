@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_kh2002_rx
+
+ObjectTemplate.create GenericFireArm bf3_kh2002_rx
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_kh2002_rx
+
+include bf3_kh2002_rx.tweak

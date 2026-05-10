@@ -1,0 +1,16 @@
+rem *** Add AK47 ***
+weaponTemplate.create ak12
+weaponTemplate.indirect 0
+weaponTemplate.minRange 0.0
+weaponTemplate.maxRange 100.0
+weaponTemplate.optimalRangePercentage 35
+weaponTemplate.setFiresThroughTransparent 0
+weaponTemplate.allowedDeviation 2.0 
+weaponTemplate.Deviation 1.0 
+weaponTemplate.setFiringPose Crouching
+weaponTemplate.setStrength Infantry    6.0
+weaponTemplate.setStrength LightArmour 3.0
+weaponTemplate.setStrength HeavyArmour 0.0
+weaponTemplate.setStrength NavalArmour 3.0
+weaponTemplate.setStrength Helicopter  3.0
+weaponTemplate.setStrength AirPlane    0.0

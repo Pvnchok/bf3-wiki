@@ -1,0 +1,265 @@
+animationSystem.cameraSpring.use 1
+animationSystem.cameraSpring.amplitude 0.03/0.02/0.03
+animationSystem.cameraSpring.zoomDamping 4/3/3
+animationSystem.cameraSpring.stiffness 10/10/10
+animationSystem.cameraSpring.move 2/2/2
+animationSystem.cameraSpring.look 1/1
+animationSystem.cameraSpring.fire 0/0/40
+
+rem *** Animations ***
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_changeFirerate.baf
+animationManager.looping 0
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_deploy.baf
+animationManager.looping 0
+animationManager.length 1.1
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_fire.baf
+animationManager.looping 0
+animationManager.noiceFreq 3
+animationManager.noiceAmplitude 0.002
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_reload.baf
+animationManager.looping 0
+animationManager.length 3.2
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_run.baf
+animationManager.length 0.666667
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_sprint.baf
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_stand.baf
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_tozoom.baf
+animationManager.looping 0
+animationManager.length 0.1
+animationSystem.createAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_fire.baf
+animationSystem.createAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_run.baf
+animationSystem.createAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_stand.baf
+
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_toprone.baf
+animationManager.length 1.25
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_fromprone.baf
+animationManager.length 1.25
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneleft.baf
+animationManager.length 0.7
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneright.baf
+animationManager.length 0.7
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneforward.baf
+animationManager.length 0.7
+animationSystem.createAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_pronebackward.baf
+animationManager.length 0.7
+
+rem *** Bundles ***
+animationSystem.createBundle changeFirerate
+animationBundle.isLooping 0
+animationBundle.fadeInTime 0.1
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_changeFirerate.baf
+
+animationSystem.createBundle deploy
+animationBundle.isLooping 0
+animationBundle.fadeInTime 0
+animationBundle.fadeOutTime 0.3
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_deploy.baf
+
+animationSystem.createBundle fire
+animationBundle.isLooping 0
+animationBundle.abruptPlayback 1
+animationBundle.fadeInTime 0.001
+animationBundle.fadeOutTime 0.05
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_fire.baf
+
+animationSystem.createBundle reload
+animationBundle.isLooping 0
+animationBundle.fadeOutTime 0.2
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_reload.baf
+
+animationSystem.createBundle run
+animationBundle.fadeOutTime 0.2
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_run.baf
+
+animationSystem.createBundle sprint
+animationBundle.fadeOutTime 0.2
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_sprint.baf
+
+animationSystem.createBundle still
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_stand.baf
+
+animationSystem.createBundle zoom_fire
+animationBundle.fadeInTime 0.001
+animationBundle.addAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_fire.baf
+
+animationSystem.createBundle zoom_run
+animationBundle.fadeOutTime 0.2
+animationBundle.addAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_run.baf
+
+animationSystem.createBundle zoom_still
+animationBundle.addAnimation Objects/Weapons/Handheld/USRIF_M203/Animations/1p/1p_m203_zoom_stand.baf
+
+animationSystem.createBundle zoomTransition
+animationBundle.isLooping 0
+animationBundle.fadeInTime 0
+animationBundle.fadeOutTime 0
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_tozoom.baf
+
+animationSystem.createBundle run_prone
+animationBundle.fadeInTime 0.5
+animationBundle.fadeOutTime 0.5
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneleft.baf
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneright.baf
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_pronebackward.baf
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_proneforward.baf
+
+animationSystem.createBundle still_prone
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_asval_stand.baf
+
+animationSystem.createBundle toProne
+animationBundle.isLooping 0
+animationBundle.fadeInTime 0.1
+animationBundle.fadeOutTime 0.11
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_toprone.baf
+
+animationSystem.createBundle toProneReverse
+animationBundle.isLooping 0
+animationBundle.fadeInTime 0.1
+animationBundle.fadeOutTime 0.1
+animationBundle.addAnimation Objects/Weapons/Handheld/bf3_as_val_pka/Animations/1p/1p_M4_fromprone.baf
+
+rem *** Triggers ***
+
+animationSystem.createTrigger Trigger zoom_still
+animationTrigger.addBundle zoom_still
+
+animationSystem.createTrigger MovementTrigger zoom_move
+animationTrigger.addBundle zoom_run
+animationTrigger.valueHolder 1p_zoom_move
+
+animationSystem.createTrigger MessageTrigger zoom_fire
+animationTrigger.addBundle zoom_fire
+animationTrigger.message 1
+
+animationSystem.createTrigger MessageTrigger zoom_changeFirerate
+animationTrigger.addBundle zoom_changeFirerate
+animationTrigger.message 8
+
+animationSystem.createTrigger Trigger zoom
+animationTrigger.addChild zoom_still
+animationTrigger.addChild zoom_move
+animationTrigger.addChild zoom_fire
+animationTrigger.addChild zoom_changeFirerate
+
+
+animationSystem.createTrigger Trigger still_stand_t
+animationTrigger.addBundle still
+
+animationSystem.createTrigger Trigger still_crouch_t
+animationTrigger.addBundle still
+
+animationSystem.createTrigger Trigger still_prone_t
+animationTrigger.addBundle still_prone
+
+animationSystem.createTrigger PoseTrigger still
+animationTrigger.addChild still_stand_t
+animationTrigger.addChild still_crouch_t
+animationTrigger.addChild still_prone_t
+animationTrigger.addChild still_prone_t
+
+animationSystem.createTrigger MovementTrigger move_stand_t
+animationTrigger.addBundle run
+animationTrigger.valueHolder 1p_move
+
+animationSystem.createTrigger MovementTrigger move_crouch_t
+animationTrigger.addBundle run
+animationTrigger.valueHolder 1p_move
+
+animationSystem.createTrigger MovementTrigger move_prone_t
+animationTrigger.addBundle run_prone
+animationTrigger.valueHolder 1p_move
+
+animationSystem.createTrigger PoseTrigger move
+animationTrigger.addChild move_stand_t
+animationTrigger.addChild move_crouch_t
+animationTrigger.addChild move_prone_t
+animationTrigger.addChild move_prone_t
+
+animationSystem.createTrigger MovementTrigger sprint
+animationTrigger.addBundle sprint
+animationTrigger.valueHolder 1p_sprint
+
+animationSystem.createTrigger MessageTrigger fire
+animationTrigger.addBundle fire
+animationTrigger.message 1
+
+animationSystem.createTrigger MessageTrigger changeFirerate
+animationTrigger.addBundle changeFirerate
+animationTrigger.message 8
+
+animationSystem.createTrigger MessageTrigger reload
+animationTrigger.addBundle reload
+animationTrigger.message 2
+
+animationSystem.createTrigger Trigger normal
+animationTrigger.addChild still
+animationTrigger.addChild move
+animationTrigger.addChild sprint
+animationTrigger.addChild fire
+animationTrigger.addChild changeFirerate
+animationTrigger.addChild reload
+
+animationSystem.createTrigger SwitchMessageTrigger root
+animationTrigger.addChild zoom
+animationTrigger.addChild normal
+animationTrigger.addBundle zoomTransition
+animationTrigger.message 4
+
+animationSystem.createTrigger Trigger fromProne_zoom
+animationTrigger.addBundle toProneReverse_zoom
+
+animationSystem.createTrigger Trigger fromProne_normal
+animationTrigger.addBundle toProneReverse
+
+animationSystem.createTrigger SwitchMessageTrigger fromProne
+animationTrigger.addChild fromProne_zoom
+animationTrigger.addChild fromProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger Trigger stillToProne_zoom
+animationTrigger.addBundle toProne_zoom
+
+animationSystem.createTrigger Trigger stillToProne_normal
+animationTrigger.addBundle toProne
+
+animationSystem.createTrigger SwitchMessageTrigger stillToProne
+animationTrigger.addChild stillToProne_zoom
+animationTrigger.addChild stillToProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger SwitchMessageTrigger forwardToProne
+animationTrigger.addChild stillToProne_zoom
+animationTrigger.addChild stillToProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger SwitchMessageTrigger backwardToProne
+animationTrigger.addChild stillToProne_zoom
+animationTrigger.addChild stillToProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger SwitchMessageTrigger leftToProne
+animationTrigger.addChild stillToProne_zoom
+animationTrigger.addChild stillToProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger SwitchMessageTrigger rightToProne
+animationTrigger.addChild stillToProne_zoom
+animationTrigger.addChild stillToProne_normal
+animationTrigger.message 4
+
+animationSystem.createTrigger Trigger specialMoves
+animationTrigger.addChild fromProne
+animationTrigger.addChild stillToProne
+animationTrigger.addChild forwardToProne
+animationTrigger.addChild backwardToProne
+animationTrigger.addChild leftToProne
+animationTrigger.addChild rightToProne
+
+animationSystem.createTrigger Trigger startup
+animationTrigger.addBundle deploy
+
+animationSystem.createTrigger Trigger completeTree
+animationTrigger.addChild root
+animationTrigger.addChild specialMoves
+animationTrigger.addChild startup
+

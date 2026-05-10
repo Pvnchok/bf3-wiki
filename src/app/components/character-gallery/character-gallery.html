@@ -1,0 +1,37 @@
+<section class="wiki-section">
+  <header class="section-header">
+    <h3 class="section-title">Personajes</h3>
+
+    <div class="filters">
+      <label class="filter">
+        <span>Modo</span>
+        <select [(ngModel)]="filtroModo" (change)="onModoChange()">
+          <option *ngFor="let m of modos" [value]="m">{{ m }}</option>
+        </select>
+      </label>
+      <label class="filter">
+        <span>Bando</span>
+        <select [(ngModel)]="filtroBando">
+          <option *ngFor="let b of bandosUnicos" [value]="b">{{ b }}</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="grid">
+    <article class="card" *ngFor="let p of personajesFiltrados">
+      <div class="thumb">
+        <img [src]="'assets/' + (p.imagen || 'placeholders/character.svg')" [alt]="p.nombre" />
+      </div>
+      <div class="card-body">
+        <div class="card-title">{{ p.nombre }}</div>
+        <div class="meta">
+          <span class="modo-badge" [class.campana]="p.modo === 'Campaña'" [class.multi]="p.modo === 'Multijugador'">{{ p.modo }}</span>
+          {{ p.bando }}
+        </div>
+        <div class="rol">{{ p.rol }}</div>
+        <p class="desc">{{ p.descripcion }}</p>
+      </div>
+    </article>
+  </div>
+</section>

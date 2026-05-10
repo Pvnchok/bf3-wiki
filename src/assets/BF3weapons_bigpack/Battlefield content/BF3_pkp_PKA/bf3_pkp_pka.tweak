@@ -1,0 +1,268 @@
+rem *** Generated with Bf2Editor.exe [created: 2005/4/5 15:44]
+GeometryTemplate.compressVertexData 1
+GeometryTemplate.maxTextureRepeat 8
+ObjectTemplate.activeSafe GenericFireArm bf3_pkp_pka
+ObjectTemplate.creator OCA-1:oca
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.castsDynamicShadow 1
+ObjectTemplate.cullRadiusScale 10
+rem ---BeginComp:WeaponHud ---
+ObjectTemplate.createComponent WeaponHud
+ObjectTemplate.weaponHud.weaponIcon Ingame\Weapons\Icons\Hud\bf3_pkp_pka.dds
+ObjectTemplate.weaponHud.altWeaponIcon Ingame\Weapons\Icons\Hud\bf3_pkp_pka.dds
+ObjectTemplate.weaponHud.selectIcon Ingame\Weapons\Icons\Hud\bf3_pkp_pka.dds
+ObjectTemplate.weaponHud.hudName "PKP-Pecheneg"
+ObjectTemplate.weaponHud.guiIndex 0
+ObjectTemplate.weaponHud.altGuiIndex 52
+ObjectTemplate.weaponHud.deviationFactor 1
+ObjectTemplate.weaponHud.overheatSound S_Weapon_Handheld_Overheat
+ObjectTemplate.weaponHud.disableOnSprint 1
+rem ---EndComp ---
+rem ---BeginComp:SingleFireComp ---
+ObjectTemplate.createComponent SingleFireComp
+ObjectTemplate.fire.roundsPerMinute 600
+ObjectTemplate.fire.addFireRate 2
+ObjectTemplate.fire.fireInCameraDof 1
+rem ---EndComp ---
+rem ---BeginComp:DefaultAmmoComp ---
+ObjectTemplate.createComponent DefaultAmmoComp
+ObjectTemplate.ammo.ammoType 1
+ObjectTemplate.ammo.magSize 100
+ObjectTemplate.ammo.nrOfMags 5
+ObjectTemplate.ammo.reloadTime 7.5
+ObjectTemplate.ammo.reloadWithoutPlayer 0
+rem ObjectTemplate.ammo.magLinkWeapon bf3_pkp_pkadeployed
+rem ---EndComp ---
+rem ---BeginComp:SoldierBasedRecoilComp ---
+rem Long Barrel 762 Standard Recoil Assault Rifle
+ObjectTemplate.createComponent SoldierBasedRecoilComp
+ObjectTemplate.recoil.hasRecoilForce 1
+ObjectTemplate.recoil.recoilForceUp CRD_UNIFORM/4/3/0
+ObjectTemplate.recoil.recoilForceLeftRight CRD_UNIFORM/-2/1/0
+ObjectTemplate.recoil.zoomModifier 0.5
+ObjectTemplate.recoil.recoilGraphFrameCount 6
+ObjectTemplate.recoil.recoilGraphExponent 5
+ObjectTemplate.recoil.recoilGraphTotalMovement 1
+rem ---EndComp ---
+rem ---BeginComp:SoldierDeviationComp ---
+rem Long Barrel 762 Iron Sight Sub Standard Accuracy Assault Rifle
+ObjectTemplate.createComponent SoldierDeviationComp
+ObjectTemplate.deviation.setFireDev 2 0.1 0.05
+ObjectTemplate.deviation.minDev 0.35
+ObjectTemplate.deviation.setTurnDev 0 0 0 0
+ObjectTemplate.deviation.setSpeedDev 0.8 0.1 0.1 0.1
+ObjectTemplate.deviation.setMiscDev 3 1.2 0.05
+ObjectTemplate.deviation.devModStand 1.4
+ObjectTemplate.deviation.devModCrouch 0.5
+ObjectTemplate.deviation.devModLie 0.2
+ObjectTemplate.deviation.devModZoom 0.3
+rem ---EndComp ---
+rem ---BeginComp:DefaultSoundComp ---
+ObjectTemplate.createComponent DefaultSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultAnimationComp ---
+ObjectTemplate.createComponent DefaultAnimationComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultZoomComp ---
+ObjectTemplate.createComponent DefaultZoomComp
+ObjectTemplate.zoom.zoomDelay 0.1
+ObjectTemplate.zoom.zoomLod 1
+ObjectTemplate.zoom.addZoomFactor 0
+ObjectTemplate.zoom.addZoomFactor 0.6
+rem ---EndComp ---
+ObjectTemplate.geometry bf3_pkp_pka
+ObjectTemplate.mapMaterial 0 Collision_Material 68
+ObjectTemplate.mapMaterial 1 lambert1 68
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType Mesh
+ObjectTemplate.aiTemplate rulmg_pkmAI
+rem -------------------------------------
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Fire1P
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Fire1P_Outdoor
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Fire3P
+ObjectTemplate.setPosition -0.001/0.032/0.613
+ObjectTemplate.addTemplate S_bf3_pkp_pka_BoltClick
+ObjectTemplate.addTemplate S_bf3_pkp_pka_TriggerClick
+ObjectTemplate.addTemplate S_bf3_pkp_pka_SwitchFireRate
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Reload1P
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Reload3P
+ObjectTemplate.setPosition 0/0.063/-0.055
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Deploy1P
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Deploy3P
+ObjectTemplate.addTemplate S_bf3_pkp_pka_Zoom
+ObjectTemplate.addTemplate e_muzz_g3a3
+ObjectTemplate.setPosition -0.001/0.032/0.513
+ObjectTemplate.addTemplate e_shellejection_pkm
+ObjectTemplate.setPosition -0.026/0.057/-0.055
+ObjectTemplate.setRotation 2.5/0/0
+rem -------------------------------------
+ObjectTemplate.animationSystem1P Objects/Weapons/Handheld/bf3_pkp_pka/AnimationSystem1p.inc
+ObjectTemplate.animationSystem3P Objects/Weapons/Handheld/RULMG_PKM/AnimationSystem3p.inc
+ObjectTemplate.projectileTemplate RULMG_PKP_Projectile
+ObjectTemplate.velocity 825
+ObjectTemplate.itemIndex 3
+ObjectTemplate.delayToUse 0.85
+
+ObjectTemplate.create GenericProjectile RULMG_PKP_Projectile
+ObjectTemplate.modifiedByUser nfe
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.createdInEditor 1
+rem ---BeginComp:DefaultCollisionComp ---
+ObjectTemplate.createComponent DefaultCollisionComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultDetonationComp ---
+ObjectTemplate.createComponent DefaultDetonationComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultProjSoundComp ---
+ObjectTemplate.createComponent DefaultProjSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultRicochetComp ---
+ObjectTemplate.createComponent DefaultRicochetComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultPenetrateComp ---
+ObjectTemplate.createComponent DefaultPenetrateComp
+rem ---EndComp ---
+ObjectTemplate.floaterMod 0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType Point
+ObjectTemplate.collisionGroups 8
+ObjectTemplate.material 38
+rem -------------------------------------
+ObjectTemplate.addTemplate S_RULMG_PKP_Projectile_Looping
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.material 38
+ObjectTemplate.tracerScaler 30
+ObjectTemplate.maxTracerScaler 30
+ObjectTemplate.minTracerScaler 1
+ObjectTemplate.tracerSizeModifier 5
+ObjectTemplate.tracerTemplate p_tracer_g
+ObjectTemplate.tracerInterval 1
+ObjectTemplate.minDamage 25
+ObjectTemplate.damage 34
+ObjectTemplate.distToStartLoseDamage 75
+ObjectTemplate.distToMinDamage 120
+
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Fire1P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_pkp_pka/sounds/fire.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 2
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 0.9
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.98/1.045/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.94/1/
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Fire3P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.soundFilename "objects/weapons/handheld/rulmg_pkm/sounds/pkm_fire_3p.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.95
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.96/1.04/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.9/1/
+ObjectTemplate.position -0.001/0.032/0.613
+ObjectTemplate.minDistance 3
+ObjectTemplate.halfVolumeDistance 15
+ObjectTemplate.soundRadius 1.5
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_BoltClick
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.createdInEditor 1
+ObjectTemplate.soundFilename "objects/weapons/handheld/rurif_gp30/sounds/gp30_bolt_click.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.69
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_TriggerClick
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.soundFilename "objects/weapons/handheld/uspis_92fs/sounds/mono/trigger_click.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.35
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_SwitchFireRate
+ObjectTemplate.modifiedByUser dsu
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Reload1P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.createdInEditor 1
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_pkp_pka/sounds/reload.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Reload3P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.createdInEditor 1
+ObjectTemplate.soundFilename "objects/weapons/handheld/rulmg_pkm/sounds/pkm_reload_3p.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.46
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/0.063/-0.055
+ObjectTemplate.minDistance 2
+ObjectTemplate.halfVolumeDistance 4
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Deploy1P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.createdInEditor 1
+ObjectTemplate.soundFilename "objects/weapons/handheld/rulmg_pkm/sounds/pkm_deploy.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.5
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Deploy3P
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.createdInEditor 1
+ObjectTemplate.soundFilename "objects/weapons/handheld/rulmg_pkm/sounds/pkm_deploy.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.5
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 0.5
+ObjectTemplate.halfVolumeDistance 1
+
+ObjectTemplate.activeSafe Sound S_bf3_pkp_pka_Zoom
+ObjectTemplate.modifiedByUser dsu
+ObjectTemplate.soundFilename "objects/weapons/handheld/rurif_bizon/sounds/zoom_generic.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.35
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_RULMG_PKP_Projectile_Looping
+ObjectTemplate.modifiedByUser nfe

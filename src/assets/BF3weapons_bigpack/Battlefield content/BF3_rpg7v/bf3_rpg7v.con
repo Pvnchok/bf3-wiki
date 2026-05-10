@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_rpg7v
+
+ObjectTemplate.create GenericFireArm bf3_rpg7v
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_rpg7v
+
+include bf3_rpg7v.tweak

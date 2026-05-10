@@ -1,0 +1,30 @@
+<section class="wiki-section">
+  <header class="section-header">
+    <h3 class="section-title">Mapas</h3>
+
+    <div class="filters">
+      <label class="filter">
+        <span>DLC</span>
+        <select [(ngModel)]="filtroDlc">
+          <option *ngFor="let d of dlcs" [value]="d">{{ d }}</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="grid">
+    <article class="card" *ngFor="let m of mapasFiltrados">
+      <div class="thumb">
+        <img [src]="'assets/' + (m.imagen || 'placeholders/map.svg')" [alt]="m.nombre" />
+      </div>
+      <div class="card-body">
+        <div class="card-title">{{ m.nombre }}</div>
+        <div class="meta">{{ m.ubicacion }} · {{ m.tipo }} · {{ m.dlc }}</div>
+        <p class="desc">{{ m.descripcion }}</p>
+        <div class="chips">
+          <span class="chip" *ngFor="let modo of m.modosRecomendados">{{ modo }}</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>

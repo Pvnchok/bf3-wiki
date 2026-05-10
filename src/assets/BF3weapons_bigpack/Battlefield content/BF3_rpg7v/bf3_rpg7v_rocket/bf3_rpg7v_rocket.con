@@ -1,0 +1,13 @@
+GeometryTemplate.create BundledMesh bf3_rpg7v_rocket
+CollisionManager.createTemplate bf3_rpg7v_rocket
+
+ObjectTemplate.create GenericProjectile bf3_rpg7v_rocket
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.collisionMesh bf3_rpg7v_rocket
+ObjectTemplate.mapMaterial 0 07_-_Default 0
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType 3
+ObjectTemplate.geometry bf3_rpg7v_rocket
+
+include bf3_rpg7v_rocket.tweak

@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_as_val_kobra
+
+ObjectTemplate.create GenericFireArm bf3_as_val_kobra
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_as_val_kobra
+
+include bf3_as_val_kobra.tweak

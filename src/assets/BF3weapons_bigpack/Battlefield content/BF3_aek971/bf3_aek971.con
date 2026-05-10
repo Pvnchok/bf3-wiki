@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_aek971
+
+ObjectTemplate.create GenericFireArm bf3_aek971
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_aek971
+
+include bf3_aek971.tweak

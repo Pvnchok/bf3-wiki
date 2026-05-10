@@ -1,0 +1,52 @@
+<section class="wiki-section">
+  <header class="section-header">
+    <h3 class="section-title">Armas</h3>
+
+    <div class="filters">
+      <label class="filter">
+        <span>Clase</span>
+        <select [(ngModel)]="filtroClase">
+          <option *ngFor="let c of clases" [value]="c">{{ c }}</option>
+        </select>
+      </label>
+
+      <label class="filter">
+        <span>Categoría</span>
+        <select [(ngModel)]="filtroCategoria">
+          <option *ngFor="let c of categorias" [value]="c">{{ c }}</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="list">
+      <button
+        class="item"
+        *ngFor="let a of armasFiltradas"
+        [class.active]="armaActiva?.id === a.id"
+        (click)="seleccionar(a)">
+        <img class="mini" [src]="'assets/' + (a.imagen || 'placeholders/weapon.svg')" [alt]="a.nombre" />
+        <div class="item-text">
+          <div class="name">{{ a.nombre }}</div>
+          <div class="meta">{{ a.clase }} · {{ a.categoria }}</div>
+        </div>
+      </button>
+    </aside>
+
+    <div class="viewer" *ngIf="armaActiva as arma">
+      <div class="viewer-top">
+        <img class="hero" [src]="'assets/' + (arma.imagen || 'placeholders/weapon.svg')" [alt]="arma.nombre" />
+        <div class="info">
+          <h4 class="title">{{ arma.nombre }}</h4>
+          <div class="meta2">{{ arma.clase }} · {{ arma.categoria }}</div>
+          <p class="desc">{{ arma.descripcion }}</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>3D:</strong> aquí podemos insertar un modelo .glb/.gltf (cuando los tengas) para rotarlo y hacer zoom.
+      </div>
+    </div>
+  </div>
+</section>

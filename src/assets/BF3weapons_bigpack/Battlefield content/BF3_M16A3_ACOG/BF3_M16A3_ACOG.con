@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh BF3_M16A3_ACOG
+
+ObjectTemplate.create GenericFireArm BF3_M16A3_ACOG
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator AU-PC:Au
+ObjectTemplate.geometry BF3_M16A3_ACOG
+
+include BF3_M16A3_ACOG.tweak

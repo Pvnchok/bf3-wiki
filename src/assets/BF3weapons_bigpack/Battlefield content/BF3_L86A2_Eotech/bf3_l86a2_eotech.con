@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_l86a2_eotech
+
+ObjectTemplate.create GenericFireArm bf3_l86a2_eotech
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_l86a2_eotech
+
+include bf3_l86a2_eotech.tweak

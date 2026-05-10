@@ -1,0 +1,332 @@
+rem *** Generated with Bf2Editor.exe [created: 2011/8/17 17:27]
+GeometryTemplate.setMaterialReflectionScale 0 0 0 0.25
+GeometryTemplate.setSpecularStaticGloss 0 0 0 0.15
+GeometryTemplate.compressVertexData 1
+GeometryTemplate.maxTextureRepeat 16
+ObjectTemplate.activeSafe GenericFireArm bf3_kh2002_rx
+ObjectTemplate.creator TLO-1:tlo
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.castsDynamicShadow 1
+ObjectTemplate.cullRadiusScale 8
+rem ---BeginComp:Radio ---
+ObjectTemplate.createComponent Radio
+ObjectTemplate.Radio.failMessage AUTO_MOODGP_reloading
+rem ---EndComp ---
+rem ---BeginComp:WeaponHud ---
+ObjectTemplate.createComponent WeaponHud
+ObjectTemplate.weaponHud.weaponIcon Ingame\Weapons\Icons\Hud\bf3_kh2002_ico.dds
+ObjectTemplate.weaponHud.altWeaponIcon Ingame\Weapons\Icons\Hud\bf3_kh2002_ico.dds
+ObjectTemplate.weaponHud.selectIcon Ingame\Weapons\Icons\Hud\bf3_kh2002_ico.dds
+ObjectTemplate.weaponHud.hudName "DIO KH-2002"
+ObjectTemplate.weaponHud.guiIndex 0
+ObjectTemplate.weaponHud.altGuiIndex 53
+ObjectTemplate.weaponHud.disableOnSprint 1
+rem ---EndComp ---
+rem ---BeginComp:SingleFireComp ---
+ObjectTemplate.createComponent SingleFireComp
+ObjectTemplate.fire.roundsPerMinute 800
+ObjectTemplate.fire.addFireRate 2
+ObjectTemplate.fire.addFireRate 1
+ObjectTemplate.fire.addFireRate 0
+ObjectTemplate.fire.projectileStartPosition 0/-0.0095347/0.37018
+rem ---EndComp ---
+rem ---BeginComp:DefaultAmmoComp ---
+ObjectTemplate.createComponent DefaultAmmoComp
+ObjectTemplate.ammo.ammoType 1
+ObjectTemplate.ammo.nrOfMags 17
+ObjectTemplate.ammo.reloadTime 3.70
+ObjectTemplate.ammo.reloadWithoutPlayer 1
+rem ---EndComp ---
+rem ---BeginComp:SoldierBasedRecoilComp ---
+ObjectTemplate.createComponent SoldierBasedRecoilComp
+ObjectTemplate.recoil.hasRecoilForce 1
+ObjectTemplate.recoil.recoilForceUp CRD_UNIFORM/0.2/0.2/0
+ObjectTemplate.recoil.recoilForceLeftRight CRD_UNIFORM/-0.4/0.4/0
+ObjectTemplate.recoil.recoilGraphFrameCount 15
+ObjectTemplate.recoil.recoilGraphExponent 6
+ObjectTemplate.recoil.recoilGraphTotalMovement 0.6
+ObjectTemplate.recoil.zoomModifier 0.58
+rem ---EndComp ---
+rem ---BeginComp:SoldierDeviationComp ---
+ObjectTemplate.createComponent SoldierDeviationComp
+ObjectTemplate.deviation.setFireDev 1.25 0.1 0.15
+ObjectTemplate.deviation.setTurnDev 0.8 0.16 0.08 0.12
+ObjectTemplate.deviation.setSpeedDev 0.8 0.16 0.08 0.12
+ObjectTemplate.deviation.setMiscDev 6 6 0.16
+ObjectTemplate.deviation.minDev 0.2
+ObjectTemplate.deviation.devModStand 2
+ObjectTemplate.deviation.devModCrouch 1.5
+ObjectTemplate.deviation.devModLie 1
+ObjectTemplate.deviation.devModZoom 0.2
+rem ---EndComp ---
+rem ---BeginComp:DefaultSoundComp ---
+ObjectTemplate.createComponent DefaultSoundComp
+rem ---EndComp ---
+rem ---BeginComp:Radio ---
+ObjectTemplate.createComponent Radio
+ObjectTemplate.Radio.failMessage AUTO_MOODGP_reloading
+rem ---EndComp ---
+rem ---BeginComp:DefaultAnimationComp ---
+ObjectTemplate.createComponent DefaultAnimationComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultZoomComp ---
+ObjectTemplate.createComponent DefaultZoomComp
+ObjectTemplate.zoom.zoomDelay 0.1
+ObjectTemplate.zoom.zoomlod 1
+ObjectTemplate.zoom.addZoomFactor 0
+ObjectTemplate.zoom.addZoomFactor 0.7
+rem ---EndComp ---
+ObjectTemplate.geometry bf3_kh2002_rx
+ObjectTemplate.floaterMod 0
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.aiTemplate KH2002_AI
+rem -------------------------------------
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Fire1P
+ObjectTemplate.setPosition -0.00154155/0.0174675/0.474922
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Fire1P_Outdoor
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Fire3P
+ObjectTemplate.setPosition -0.00107837/0.0164062/0.474377
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_BoltClick
+ObjectTemplate.setPosition 0/0.0271776/-0.108983
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_TriggerClick
+ObjectTemplate.setPosition 0/-0.0442018/-0.0382003
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_SwitchFireRate
+ObjectTemplate.setPosition 0/-0.0181397/-0.0909292
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Reload1P
+ObjectTemplate.setPosition 0/-0.063823/0.0222512
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Reload3P
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Deploy1P
+ObjectTemplate.setPosition 0/0.0595026/-0.0856211
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Deploy3P
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Zoom
+ObjectTemplate.setPosition 0/0.0913384/-0.0160701
+ObjectTemplate.addTemplate S_bf3_kh2002_rx_Deploy3P
+ObjectTemplate.setPosition 0/0.0159245/-0.0538461
+ObjectTemplate.addTemplate e_muzz_m4
+ObjectTemplate.setPosition 0/-0.0095347/0.37018
+ObjectTemplate.addTemplate e_shellejection_556
+ObjectTemplate.setPosition -0.00415163/-0.0106268/-0.167824
+ObjectTemplate.setRotation -10/0/11
+rem -------------------------------------
+ObjectTemplate.animationSystem1P objects/weapons/handheld/bf3_kh2002_rx/AnimationSystem1p.inc
+ObjectTemplate.animationSystem3P objects/weapons/handheld/eurif_famas/AnimationSystem3p.inc
+ObjectTemplate.projectileTemplate KH2002_Projectile
+ObjectTemplate.velocity 750
+ObjectTemplate.itemIndex 3
+ObjectTemplate.delayToUse 1
+ObjectTemplate.heatAddWhenFire 0.0334
+
+ObjectTemplate.create GenericProjectile KH2002_Projectile
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.createNotInGrid 1
+rem ---BeginComp:DefaultCollisionComp ---
+ObjectTemplate.createComponent DefaultCollisionComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultDetonationComp ---
+ObjectTemplate.createComponent DefaultDetonationComp
+ObjectTemplate.detonation.explosionMaterial 38
+ObjectTemplate.detonation.explosionRadius 3
+ObjectTemplate.detonation.explosionForce 0.7
+ObjectTemplate.detonation.explosionDamage 0
+ObjectTemplate.detonation.detectionRadius 3
+ObjectTemplate.detonation.maxDepthForExplosion 3
+ObjectTemplate.detonation.detonateOnWaterCollision 0
+rem ---EndComp ---
+rem ---BeginComp:DefaultProjSoundComp ---
+ObjectTemplate.createComponent DefaultProjSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultRicochetComp ---
+ObjectTemplate.createComponent DefaultRicochetComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultPenetrateComp ---
+ObjectTemplate.createComponent DefaultPenetrateComp
+ObjectTemplate.penetrate.allowSolidPenetration 1
+ObjectTemplate.penetrate.allowLiquidPenetration 1
+rem ---EndComp ---
+ObjectTemplate.floaterMod 0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType Point
+ObjectTemplate.collisionGroups 8
+ObjectTemplate.material 38
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/1/0/0
+ObjectTemplate.material 38
+ObjectTemplate.hasOnTimeEffect 1
+ObjectTemplate.tracerScaler 42
+ObjectTemplate.maxTracerScaler 71
+ObjectTemplate.minTracerScaler 11
+ObjectTemplate.tracerSizeModifier 6
+ObjectTemplate.tracerConvergeDistance 20
+ObjectTemplate.tracerTemplate p_tracer_r
+ObjectTemplate.tracerInterval 5
+ObjectTemplate.detonation.timeUntilCanDetonate 0.08
+ObjectTemplate.minDamage 0
+ObjectTemplate.damage 46.72
+objecttemplate.damagemandownsoldiers 1
+ObjectTemplate.distToStartLoseDamage 10
+ObjectTemplate.distToMinDamage 450
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Fire1P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_kh2002_rx/sounds/fire_indoor.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 0
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.98/1.035/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.95/1/
+ObjectTemplate.position -0.00154155/0.0174675/0.474922
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Fire1P_Outdoor
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_kh2002_rx/sounds/fire_1p.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 0
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.98/1.035/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.95/1/
+ObjectTemplate.position -0.00154155/0.0174675/0.474922
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Fire3P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_kh2002_rx/sounds/fire_3p.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.98/1.035/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.95/1/
+ObjectTemplate.position -0.00107837/0.0164062/0.474377
+ObjectTemplate.minDistance 1
+ObjectTemplate.halfVolumeDistance 15
+ObjectTemplate.soundRadius 1
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_BoltClick
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/usrif_m4/sounds/mono/m4_boltclick.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/0.0271776/-0.108983
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_TriggerClick
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/uspis_92fs/sounds/mono/trigger_click.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.5
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/-0.0442018/-0.0382003
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_SwitchFireRate
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/usrif_m4/sounds/mono/m4_fire_rate_switch.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.55
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/-0.0181397/-0.0909292
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Reload1P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_kh2002_rx/sounds/kh2002_reload.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/-0.063823/0.0222512
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Reload3P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/eurif_famas/sounds/famas_reload3p.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.65
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 0.8
+ObjectTemplate.halfVolumeDistance 1.6
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Deploy1P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/usrif_g36c/sounds/g36c_deploy_1p.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.42
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/0.0595026/-0.0856211
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Deploy3P
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/usrif_g36c/sounds/g36c_deploy_3p.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.42
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 0.8
+ObjectTemplate.halfVolumeDistance 1.6
+
+ObjectTemplate.activeSafe Sound S_bf3_kh2002_rx_Zoom
+ObjectTemplate.modifiedByUser "Alexander"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/rurif_bizon/sounds/zoom_generic.wav,objects/weapons/handheld/rurif_bizon/sounds/zoom_2.wav,objects/weapons/handheld/rurif_bizon/sounds/zoom_3.wav,objects/weapons/handheld/rurif_bizon/sounds/zoom_4.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.5
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/0.0913384/-0.0160701
+

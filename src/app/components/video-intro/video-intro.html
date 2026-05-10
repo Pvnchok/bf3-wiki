@@ -1,0 +1,21 @@
+<!-- Pantalla de Inicio -->
+<div id="start-screen" #startScreen>
+    <button id="start-btn" (click)="iniciarVideo()">Deploy</button>
+</div>
+
+<!-- Contenedor del Video -->
+<div id="video-container" #videoContainer>
+    <video id="intro-video" src="assets/bf3-intro.mp4" preload="auto" #videoElement></video>
+    <div id="video-overlay-dark" #overlayDark></div>
+</div>
+
+<!-- Zona del botón (siempre “está ahí” para que al pasar el mouse vuelva a aparecer) -->
+<div
+    id="skip-zone"
+    *ngIf="skipDisponible"
+    (mouseenter)="mostrarSkipTemporal()"
+    (mousemove)="mostrarSkipTemporal()">
+    <button id="skip-btn" [class.visible]="skipVisible" (click)="saltarIntro()">
+        Saltar intro
+    </button>
+</div>

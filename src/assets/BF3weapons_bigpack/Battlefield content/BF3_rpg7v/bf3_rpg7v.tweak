@@ -1,0 +1,228 @@
+rem *** Generated with Bf2Editor.exe [created: 2006/6/9 4:13]
+GeometryTemplate.compressVertexData 1
+GeometryTemplate.maxTextureRepeat 8
+GeometryTemplate.hasAdditiveAlpha 1
+ObjectTemplate.activeSafe GenericFireArm bf3_rpg7v
+ObjectTemplate.creator MBA-1:mba
+ObjectTemplate.modifiedByUser "dth"
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.castsDynamicShadow 1
+rem ---BeginComp:WeaponHud ---
+ObjectTemplate.createComponent WeaponHud
+ObjectTemplate.weaponHud.weaponIcon Ingame\Weapons\Icons\Hud\rpg.dds
+rem ObjectTemplate.weaponHud.altWeaponIcon Ingame\Weapons\Icons\Hud\rpg.dds
+ObjectTemplate.weaponHud.selectIcon Ingame\Weapons\Icons\Hud\rpg.dds
+ObjectTemplate.weaponHud.specialAbilityIcon Ingame\Weapons\Icons\Hud\SpecialKitIcons\antiTank.tga
+ObjectTemplate.weaponHud.hudName "RPG-7V"
+ObjectTemplate.weaponHud.guiIndex 0
+ObjectTemplate.weaponHud.altGuiIndex 52
+rem ---EndComp ---
+rem ---BeginComp:SingleFireComp ---
+ObjectTemplate.createComponent SingleFireComp
+ObjectTemplate.fire.addFireRate 0
+ObjectTemplate.fire.projectileStartPosition 0.00009/-0.00333/0.20659
+ObjectTemplate.fire.hideWeaponAfterFiringDelay 0
+ObjectTemplate.fire.showWeaponAfterReloadDelay 1
+ObjectTemplate.fire.dropLod 3
+ObjectTemplate.fire.hideLod 2
+rem ---EndComp ---
+rem ---BeginComp:DefaultAmmoComp ---
+ObjectTemplate.createComponent DefaultAmmoComp
+ObjectTemplate.ammo.ammoType 1
+ObjectTemplate.ammo.nrOfMags 6
+ObjectTemplate.ammo.magSize 1
+ObjectTemplate.ammo.reloadTime 4.31
+ObjectTemplate.ammo.reloadWithoutPlayer 1
+ObjectTemplate.ammo.toggleWhenNoAmmo 1
+rem ---EndComp ---
+rem ---BeginComp:SoldierBasedRecoilComp ---
+ObjectTemplate.createComponent SoldierBasedRecoilComp
+rem ---EndComp ---
+rem ---BeginComp:SoldierDeviationComp ---
+ObjectTemplate.createComponent SoldierDeviationComp
+ObjectTemplate.deviation.setFireDev 3 0.2 0.3
+ObjectTemplate.deviation.minDev 1.0
+ObjectTemplate.deviation.setTurnDev 0 0 0 0
+ObjectTemplate.deviation.setSpeedDev 3 0.2 0.2 0.12
+ObjectTemplate.deviation.setMiscDev 3 2.5 0.04
+ObjectTemplate.deviation.devModStand 1.0
+ObjectTemplate.deviation.devModCrouch 0.75
+ObjectTemplate.deviation.devModLie 0.75
+ObjectTemplate.deviation.devModZoom 0.4
+rem ---EndComp ---
+rem ---BeginComp:DefaultSoundComp ---
+ObjectTemplate.createComponent DefaultSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultAnimationComp ---
+ObjectTemplate.createComponent DefaultAnimationComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultZoomComp ---
+ObjectTemplate.createComponent DefaultZoomComp
+ObjectTemplate.zoom.zoomDelay 0.15
+ObjectTemplate.zoom.zoomLod 1
+ObjectTemplate.zoom.addZoomFactor 0
+ObjectTemplate.zoom.addZoomFactor 0.8
+ObjectTemplate.zoom.zoomOutAfterFire 1
+rem ---EndComp ---
+ObjectTemplate.geometry bf3_rpg7v
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.aiTemplate bf3_rpg7v
+rem -------------------------------------
+ObjectTemplate.addTemplate S_bf3_rpg7v_Fire1P
+ObjectTemplate.addTemplate S_bf3_rpg7v_Fire1P_Outdoor
+ObjectTemplate.addTemplate S_bf3_rpg7v_Fire3P
+ObjectTemplate.addTemplate S_bf3_rpg7v_BoltClick
+ObjectTemplate.addTemplate S_bf3_rpg7v_TriggerClick
+ObjectTemplate.addTemplate S_bf3_rpg7v_SwitchFireRate
+ObjectTemplate.addTemplate S_bf3_rpg7v_Reload1P
+ObjectTemplate.addTemplate S_bf3_rpg7v_Reload3P
+ObjectTemplate.addTemplate S_bf3_rpg7v_Deploy1P
+ObjectTemplate.addTemplate S_bf3_rpg7v_Deploy3P
+ObjectTemplate.addTemplate S_bf3_rpg7v_Zoom
+ObjectTemplate.addTemplate S_bf3_rpg7v_Looping
+ObjectTemplate.addTemplate S_bf3_rpg7v_Projectile_Looping
+ObjectTemplate.addTemplate e_muzz_rocketpod
+ObjectTemplate.setPosition 0.0/-0.002/0.282
+ObjectTemplate.setRotation 0/-180/0
+ObjectTemplate.addTemplate e_muzz_Tow
+ObjectTemplate.setPosition 0.0/-0.002/0.282
+ObjectTemplate.addTemplate e_sam_backblast
+ObjectTemplate.setPosition 0.0/-0.002/-0.681
+rem -------------------------------------
+ObjectTemplate.animationSystem1P objects/weapons/handheld/bf3_rpg7v/AnimationSystem1p.inc
+ObjectTemplate.animationSystem3P objects/weapons/handheld/bf3_rpg7v/AnimationSystem3p.inc
+ObjectTemplate.projectileTemplate bf3_rpg7v_rocket
+ObjectTemplate.keepProjectiles 5
+ObjectTemplate.velocity 80
+ObjectTemplate.itemIndex 4
+ObjectTemplate.delayToUse 1.2
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Fire1P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/fire.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1.85
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Fire1P_Outdoor
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/fire_outdoor.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1.85
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Fire3P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/fire3p.wav"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 4
+ObjectTemplate.halfVolumeDistance 20
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_BoltClick
+ObjectTemplate.modifiedByUser "daveke"
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_TriggerClick
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/uspis_92fs/sounds/mono/trigger_click.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.3
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_SwitchFireRate
+ObjectTemplate.modifiedByUser "daveke"
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Reload1P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/reload.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Reload3P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/reload.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.9
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 2
+ObjectTemplate.halfVolumeDistance 4
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Deploy1P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/RocketLauncher_deploy.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Deploy3P
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_rpg7v/sounds/RocketLauncher_deploy.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.8
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 0
+ObjectTemplate.minDistance 0.5
+ObjectTemplate.halfVolumeDistance 2
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Zoom
+ObjectTemplate.modifiedByUser "daveke"
+ObjectTemplate.lowSamples 2147483647
+ObjectTemplate.mediumSamples 2147483647
+ObjectTemplate.soundFilename "objects/weapons/handheld/usatp_predator/sounds/mono/zoom.wav"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_rpg7v_Looping
+ObjectTemplate.modifiedByUser "daveke"
+

@@ -1,0 +1,11 @@
+GeometryTemplate.create BundledMesh bf3_ak74m_pkagl
+
+
+ObjectTemplate.create GenericFireArm bf3_ak74m_pkaGP
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator JSA-1:jsa
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType 3
+ObjectTemplate.geometry bf3_ak74m_pkagl
+
+include bf3_ak74m_pkaGP.tweak

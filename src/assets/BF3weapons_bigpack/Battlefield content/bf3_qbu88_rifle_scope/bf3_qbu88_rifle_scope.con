@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_qbu88_rifle_scope
+
+ObjectTemplate.create GenericFireArm bf3_qbu88_rifle_scope
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_qbu88_rifle_scope
+
+include bf3_qbu88_rifle_scope.tweak

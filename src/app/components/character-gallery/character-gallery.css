@@ -1,0 +1,133 @@
+.wiki-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.section-title {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.filter select {
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.thumb {
+  height: 120px;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+.card-body {
+  padding: 12px;
+}
+
+.card-title {
+  font-family: 'Roboto Condensed', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.meta {
+  color: #b7b7b7;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 0.95rem;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.modo-badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.modo-badge.campana {
+  background: rgba(255, 123, 0, 0.2);
+  border: 1px solid rgba(255, 123, 0, 0.4);
+  color: #ff9e4a;
+}
+
+.modo-badge.multi {
+  background: rgba(0, 210, 255, 0.2);
+  border: 1px solid rgba(0, 210, 255, 0.4);
+  color: #7ef0ff;
+}
+
+.rol {
+  color: #e0e0e0;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 0.9rem;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.desc {
+  margin: 10px 0 0;
+  color: #ddd;
+  font-family: 'Roboto Condensed', sans-serif;
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+GeometryTemplate.create BundledMesh bf3_saiga12
+
+ObjectTemplate.create GenericFireArm bf3_saiga12
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator SPEC-OPS:Rost
+ObjectTemplate.geometry bf3_saiga12
+
+include bf3_saiga12.tweak

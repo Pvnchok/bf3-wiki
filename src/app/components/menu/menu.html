@@ -1,0 +1,49 @@
+<!-- Le decimos que agregue la clase "visible" solo si mostrarMenu es true -->
+<div id="ui-overlay" [class.visible]="mostrarMenu">
+    <!-- COLUMNA IZQUIERDA: MENÚ -->
+    <div id="menu-wrapper">
+        <div id="game-logo">BATTLEFIELD 3™</div>
+        
+        <!-- Navegación rápida a galerías -->
+        <div class="quick-nav">
+            <a routerLink="/mapas" class="quick-nav-btn">
+                <span class="icon">🗺️</span>
+                <span>Mapas</span>
+            </a>
+            <a routerLink="/armas" class="quick-nav-btn">
+                <span class="icon">🔫</span>
+                <span>Armas</span>
+            </a>
+            <a routerLink="/personajes" class="quick-nav-btn">
+                <span class="icon">👤</span>
+                <span>Personajes</span>
+            </a>
+        </div>
+        
+        <div class="nav-menu">
+            <button
+                *ngFor="let s of secciones"
+                class="menu-btn"
+                [class.active]="seccionActiva === s.id"
+                (click)="seleccionarMenu(s.id)">
+                {{ s.label }}
+            </button>
+        </div>
+    </div>
+
+    <!-- COLUMNA DERECHA: INFORMACIÓN -->
+    <div id="content-wrapper">
+        <div
+            *ngFor="let s of secciones"
+            class="info-content"
+            [class.active]="seccionActiva === s.id">
+            <h2 class="info-title">{{ s.titulo }}</h2>
+            <p class="info-text" *ngFor="let p of s.parrafos">{{ p }}</p>
+
+            <ul class="info-list" *ngIf="s.lista?.length">
+                <li *ngFor="let item of s.lista">{{ item }}</li>
+            </ul>
+        </div>
+
+    </div>
+</div>

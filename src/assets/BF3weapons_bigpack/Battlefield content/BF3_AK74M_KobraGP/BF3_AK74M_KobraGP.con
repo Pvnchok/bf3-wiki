@@ -1,0 +1,11 @@
+GeometryTemplate.create BundledMesh bf3_ak74m_kobragl
+
+
+ObjectTemplate.create GenericFireArm BF3_AK74M_KobraGP
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.creator JSA-1:jsa
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType 3
+ObjectTemplate.geometry bf3_ak74m_kobragl
+
+include BF3_AK74M_KobraGP.tweak

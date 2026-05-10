@@ -1,0 +1,272 @@
+rem *** Generated with Bf2Editor.exe [created: 2014/2/24 20:1]
+GeometryTemplate.setMaterialReflectionScale 0 0 0 0.35
+GeometryTemplate.compressVertexData 1
+GeometryTemplate.maxTextureRepeat 16
+ObjectTemplate.activeSafe GenericFireArm bf3_saiga12
+ObjectTemplate.creator owner:ineffably
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.saveInSeparateFile 1
+ObjectTemplate.castsDynamicShadow 1
+ObjectTemplate.cullRadiusScale 10
+rem ---BeginComp:WeaponHud ---
+ObjectTemplate.createComponent WeaponHud
+ObjectTemplate.weaponHud.weaponIcon Ingame\Weapons\Icons\Hud\BF4_Saiga.dds
+ObjectTemplate.weaponHud.altWeaponIcon Ingame\Weapons\Icons\Hud\BF4_Saiga.dds
+ObjectTemplate.weaponHud.selectIcon Ingame\Weapons\Icons\Hud\BF4_Saiga.dds
+ObjectTemplate.weaponHud.hudName "Saiga 12"
+ObjectTemplate.weaponHud.guiIndex 0
+ObjectTemplate.weaponHud.altGuiIndex 52
+ObjectTemplate.weaponHud.deviationFactor 5
+ObjectTemplate.weaponHud.maxVisualDeviation 20
+ObjectTemplate.weaponHud.minVisualDeviation 2
+ObjectTemplate.weaponHud.disableOnSprint 1
+rem ---EndComp ---
+rem ---BeginComp:SingleFireComp ---
+ObjectTemplate.createComponent SingleFireComp
+ObjectTemplate.fire.roundsPerMinute 360
+ObjectTemplate.fire.addFireRate 0
+ObjectTemplate.fire.fireInCameraDof 1
+ObjectTemplate.fire.batchSize 12
+rem ---EndComp ---
+rem ---BeginComp:DefaultAmmoComp ---
+ObjectTemplate.createComponent DefaultAmmoComp
+ObjectTemplate.ammo.nrOfMags 10
+ObjectTemplate.ammo.magSize 12
+ObjectTemplate.ammo.reloadTime 3
+ObjectTemplate.ammo.reloadWithoutPlayer 0
+rem ---EndComp ---
+rem ---BeginComp:SoldierBasedRecoilComp ---
+ObjectTemplate.createComponent SoldierBasedRecoilComp
+ObjectTemplate.recoil.hasRecoilForce 1
+ObjectTemplate.recoil.recoilForceUp CRD_UNIFORM/2.45/2.5/0
+ObjectTemplate.recoil.recoilForceLeftRight CRD_UNIFORM/2.0/-2.0/0
+ObjectTemplate.recoil.zoomModifier 0.6
+ObjectTemplate.recoil.goBackOnRecoil 0
+rem ---EndComp---
+rem ---BeginComp:SoldierDeviationComp ---
+ObjectTemplate.createComponent SoldierDeviationComp
+ObjectTemplate.deviation.setFireDev 1.5 1.8 0.05
+ObjectTemplate.deviation.minDev 0.8
+ObjectTemplate.deviation.subProjectileDev 1.35
+ObjectTemplate.deviation.setTurnDev 0 0 0 0
+ObjectTemplate.deviation.setSpeedDev 1.5 0.4 0.4 0.1
+ObjectTemplate.deviation.setMiscDev 1.5 2 0.05
+ObjectTemplate.deviation.devModStand 0.67
+ObjectTemplate.deviation.devModCrouch 0.5
+ObjectTemplate.deviation.devModLie 0.5
+ObjectTemplate.deviation.devModZoom 0.1
+rem ---EndComp ---
+rem ---BeginComp:DefaultSoundComp ---
+ObjectTemplate.createComponent DefaultSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultAnimationComp ---
+ObjectTemplate.createComponent DefaultAnimationComp
+ObjectTemplate.animation.useShiftAnimation 1
+ObjectTemplate.animation.shiftDelay .05
+rem ---EndComp ---
+rem ---BeginComp:DefaultZoomComp ---
+ObjectTemplate.createComponent DefaultZoomComp
+ObjectTemplate.zoom.zoomDelay 0.4
+ObjectTemplate.zoom.addZoomFactor 0
+ObjectTemplate.zoom.addZoomFactor 1.0
+ObjectTemplate.zoom.mouseSpeedMod 0.6
+rem ---EndComp ---
+ObjectTemplate.geometry bf3_saiga12
+ObjectTemplate.hasMobilePhysics 0
+ObjectTemplate.aiTemplate shotgun_ai
+rem -------------------------------------
+ObjectTemplate.addTemplate S_bf3_saiga12_Fire1P
+ObjectTemplate.addTemplate S_bf3_saiga12_Fire1P_Outdoor
+ObjectTemplate.addTemplate S_bf3_saiga12_Fire3P
+ObjectTemplate.setPosition 0/0.025/0.49
+ObjectTemplate.addTemplate S_bf3_saiga12_BoltClick
+ObjectTemplate.addTemplate S_bf3_saiga12_TriggerClick
+ObjectTemplate.addTemplate S_bf3_saiga12_SwitchFireRate
+ObjectTemplate.addTemplate S_bf3_saiga12_Reload1P
+ObjectTemplate.addTemplate S_bf3_saiga12_Reload3P
+ObjectTemplate.setPosition 0/0.002/0.012
+ObjectTemplate.addTemplate S_bf3_saiga12_Deploy1P
+ObjectTemplate.addTemplate S_bf3_saiga12_Deploy3P
+ObjectTemplate.addTemplate S_bf3_saiga12_Zoom
+ObjectTemplate.addTemplate e_muzz_shotgun
+ObjectTemplate.setPosition 0/0.025/0.45
+ObjectTemplate.addTemplate e_shellejection_shotgun
+ObjectTemplate.setPosition 0.006/0.044/0.028
+ObjectTemplate.setRotation 7.5/0/5
+rem -------------------------------------
+ObjectTemplate.animationSystem1P Objects/Weapons/Handheld/bf3_saiga12/AnimationSystem1p.inc
+ObjectTemplate.animationSystem3P Objects/Weapons/Handheld/bf3_saiga12/AnimationSystem3p.inc
+ObjectTemplate.projectileTemplate rusht_saiga12_Projectile
+ObjectTemplate.velocity 400
+ObjectTemplate.itemIndex 3
+ObjectTemplate.delayToUse 1.2
+
+
+
+ObjectTemplate.create GenericProjectile rusht_saiga12_Projectile
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.createNotInGrid 1
+ObjectTemplate.createdInEditor 1
+rem ---BeginComp:DefaultCollisionComp ---
+ObjectTemplate.createComponent DefaultCollisionComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultDetonationComp ---
+ObjectTemplate.createComponent DefaultDetonationComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultProjSoundComp ---
+ObjectTemplate.createComponent DefaultProjSoundComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultRicochetComp ---
+ObjectTemplate.createComponent DefaultRicochetComp
+rem ---EndComp ---
+rem ---BeginComp:DefaultPenetrateComp ---
+ObjectTemplate.createComponent DefaultPenetrateComp
+rem ---EndComp ---
+ObjectTemplate.floaterMod 0
+ObjectTemplate.hasMobilePhysics 1
+ObjectTemplate.hasCollisionPhysics 1
+ObjectTemplate.physicsType Point
+ObjectTemplate.collisionGroups 8
+ObjectTemplate.material 41
+rem -------------------------------------
+ObjectTemplate.addTemplate S_rusht_saiga12_Projectile_Looping
+rem -------------------------------------
+ObjectTemplate.timeToLive CRD_NONE/0.7/0/0
+ObjectTemplate.material 41
+ObjectTemplate.minDamage 60
+ObjectTemplate.damage 65
+ObjectTemplate.distToStartLoseDamage 40
+ObjectTemplate.distToMinDamage 100
+
+
+
+
+
+
+
+
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Fire1P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_fire_1p_indoor.ogg"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.97/1.03/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.9/1/
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Fire1P_Outdoor
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_fire_1p.ogg"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.97/1.03/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.9/1/
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Fire3P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_fire_3p.ogg"
+ObjectTemplate.loopCount 0
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.pitchEnvelope 0/1/0.9/1.1/1/1/0/0.97/1.03/
+ObjectTemplate.volumeEnvelope 0/1/0/1/1/1/0/0.9/1/
+ObjectTemplate.position 0/0.025/0.49
+ObjectTemplate.minDistance 3
+ObjectTemplate.halfVolumeDistance 30
+objectTemplate.soundradius 1.5
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_BoltClick
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/common/monosounds/shotgun_bolt.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.53
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 0.5
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_TriggerClick
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/common/monosounds/shotgun_trigger.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.35
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_SwitchFireRate
+ObjectTemplate.modifiedByUser jsa
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Reload1P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_reload_1p.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Reload3P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_reload_3p.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 1
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.position 0/0.002/0.012
+ObjectTemplate.minDistance 2
+ObjectTemplate.halfVolumeDistance 4
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Deploy1P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_deploy_1p.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.96
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Deploy3P
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/bf3_saiga12/sounds/saiga_deploy_3p.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 1
+ObjectTemplate.stopType 0
+ObjectTemplate.volume 0.39
+ObjectTemplate.pitch 1
+ObjectTemplate.reverbLevel 1
+ObjectTemplate.minDistance 0.5
+ObjectTemplate.halfVolumeDistance 1
+
+ObjectTemplate.activeSafe Sound S_bf3_saiga12_Zoom
+ObjectTemplate.modifiedByUser jsa
+ObjectTemplate.soundFilename "objects/weapons/handheld/common/monosounds/shotgun_semi_aim.ogg"
+ObjectTemplate.loopCount 1
+ObjectTemplate.is3dSound 0
+ObjectTemplate.stopType 1
+ObjectTemplate.volume 0.92
+ObjectTemplate.pitch 1
+ObjectTemplate.pan 0.5
+ObjectTemplate.reverbLevel 1
